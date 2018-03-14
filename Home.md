@@ -5,4 +5,4 @@ Credentials for demo:
 
 username: `selfservice`
 
-password: `Password1234`
+password: `password`
